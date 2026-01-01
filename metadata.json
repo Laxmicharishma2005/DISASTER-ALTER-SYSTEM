@@ -1,0 +1,7 @@
+{
+  "name": "ClimateGuardian",
+  "description": "A real-time climate monitoring and natural disaster alert system using Gemini AI with Google Search grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
